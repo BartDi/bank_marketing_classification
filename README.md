@@ -9,10 +9,10 @@ Accuracy: 0.9041
 Precision: 0.6564
 Recall: 0.3868
 F1: 0.4868
-Predicted
-       0        1
-0   [[11646   323]
-1   [ 978    617]]
+|       | Predicted 0 | Predicted 1 |
+|-------|------------|------------|
+| True 0 | 11646      | 323        |
+| True 1 | 978        | 617        |
 
 # Accuracy = 90% that's a lot, Recall = 39% model poorly recognizes positive class, precision = 65% it's better but positive class accounts for 12%, hence that's strenght thesis that model poorly recognizes positive class. F1 is somewhere between precision and recall
 
